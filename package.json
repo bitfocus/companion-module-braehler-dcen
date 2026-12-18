@@ -1,19 +1,21 @@
 {
-	"name": "your-module-name",
-	"version": "0.1.0",
-	"main": "src/main.js",
+	"name": "braehler-dcen",
+	"version": "1.0.0",
+	"main": "main.js",
 	"type": "module",
 	"scripts": {
 		"format": "prettier -w .",
-		"package": "companion-module-build"
+		"package": "companion-module-build",
+		"test": "node --test",
+		"build": "yarn test"
 	},
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/bitfocus/companion-module-your-module-name.git"
+		"url": "git+https://github.com/bitfocus/companion-module-braehler-dcen.git"
 	},
 	"engines": {
-		"node": "^26",
+		"node": "^22",
 		"yarn": "^4"
 	},
 	"dependencies": {
